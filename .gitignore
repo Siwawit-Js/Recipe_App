@@ -1,0 +1,90 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configurations and IDE settings for JetBrains
+# IntelliJ-based IDEs.
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Web related
+node_modules/
+package-lock.json
+build/
+
+# Android related
+**/android/**/generated/
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+android/local.properties
+android/key.properties
+android/app/google-services.json
+.gradle/
+
+# iOS related
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/App.framework
+**/ios/Flutter/App.xcframework
+**/ios/Flutter/engine_sidecar_build/
+**/ios/Flutter/ephemeral/
+**/ios/Frameworks/
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flash/
+**/ios/Config/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.h
+**/ios/Runner/GeneratedPluginRegistrant.m
+**/ios/Runner/GoogleService-Info.plist
+**/ios/.last_build_id
+Podfile.lock
+
+# macOS related
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/Runner/GeneratedPluginRegistrant.swift
+**/macos/Runner/GoogleService-Info.plist
+
+# Linux related
+**/linux/flutter/ephemeral/
+
+# Windows related
+**/windows/flutter/ephemeral/
+**/windows/CMakeCache.txt
+**/windows/CMakeFiles/
+**/windows/CMakeGeneration.cmake
+**/windows/CMakeLists.txt.user
+**/windows/cmake_install.cmake
+**/windows/google_services_json.h
+
+# Exceptions to above rules
+!**/ios/Runner/AppDelegate.m
+!**/ios/Runner/AppDelegate.h
+!**/ios/Runner/main.m
+!**/ios/Runner/Info.plist

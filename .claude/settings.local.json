@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub:*)",
+      "Bash(\"C:/Users/User/AppData/Local/Android/sdk/cmdline-tools/latest/bin/sdkmanager.bat\" --uninstall \"platforms;android-34\")"
+    ]
+  }
+}
